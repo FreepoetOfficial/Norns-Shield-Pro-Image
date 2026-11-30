@@ -2,6 +2,12 @@
 
 Download and flash system images for Norns-Shield-Pro. This repository contains the flashing guide; image archives are available under [Releases](https://github.com/FreepoetOfficial/Norns-Shield-Pro-Image/releases).
 
+## Where to buy
+
+Available from the FREEPOET store:
+
+- [Norns Shield Pro](https://freepoet.co.uk/products/norns-xl-pro)
+
 ## Before you start
 
 - Back up any files, scripts, and settings you want to keep from your existing card. **Flashing erases all data on the selected target drive.**
