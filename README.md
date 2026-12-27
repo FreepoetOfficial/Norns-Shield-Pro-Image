@@ -1,6 +1,6 @@
 # Norns-Shield-Pro Image
 
-Download and flash system images for Norns-Shield-Pro. This repository contains the flashing guide; image archives are available under [Releases](https://github.com/FreepoetOfficial/Norns-Shield-Pro-Image/releases).
+Download and flash system images for Norns-Shield-Pro. This repository contains the flashing guide; image archives are available under [Releases](https://github.com/FreepoetOfficial/Norns-Shield-Pro-Image/releases). Schematic, BOM, and Gerber files are in [Norns-Shield-Pro](https://github.com/FreepoetOfficial/Norns-Shield-Pro).
 
 ## Where to buy
 
